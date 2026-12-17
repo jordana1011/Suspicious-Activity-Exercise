@@ -1,0 +1,18 @@
+Suspicious Activity Exercise
+
+Observation: 10 failed logins from a different IP address from admin. Successful    
+	     login from labuser from the correct IP address.
+
+Potential Risk: This could raise concern because there was 10 failed logins from a
+                a different IP address which could signify brute force attack.
+
+Evidence:       The failed login attempts was towards that one account.
+
+Next Step:	Check the account activity, network traffic, and determine whether
+		these failed attempts were from the authorized user or not.
+
+Using commands can help with identifying any failed login  such as,
+ wc -l [counts lines] and grep [searches] 
+
+#grep -i "accepted" /var/log/auth.log
+#wc -l /var/log/auth.log
